@@ -47,7 +47,7 @@ public class FindDuplicates {
             throw new NullPointerException("Input string cannot be empty");
         }
 
-        Map<Character, Integer> map = new LinkedHashMap<Character, Integer>();
+        Map<Character, Integer> map = new LinkedHashMap<>();
 
         for (Character ch: input.toCharArray()){
             if (ch != ' ') {
