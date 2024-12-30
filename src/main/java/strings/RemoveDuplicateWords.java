@@ -15,6 +15,10 @@ public class RemoveDuplicateWords {
     }
 
     public static String removeDuplicate(String input){
+        /*
+        e.g. Input = I am very very happy
+        Output = I am very happy
+        */
         String[] arr = input.split("\\s+");
 
         Set<String> set = new LinkedHashSet<>();
