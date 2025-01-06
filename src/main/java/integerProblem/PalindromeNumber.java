@@ -12,17 +12,12 @@ public class PalindromeNumber {
             num = num / 10;
         }
 
-        if(reverse == x){
-            return true;
-        }
-        else {
-            return false;
-        }
+        return reverse == x;
     }
 
     public static void main(String[] args) {
         PalindromeNumber p = new PalindromeNumber();
 
-        System.out.println(p.isPalindrome(-44));
+        System.out.println(p.isPalindrome(44));
     }
 }
