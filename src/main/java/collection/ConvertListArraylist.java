@@ -3,7 +3,7 @@ package collection;
 import java.util.ArrayList;
 import java.util.List;
 
-public class ConvertListToArraylist {
+public class ConvertListArraylist {
 
     public static void main(String[] args) {
         List<String> list = List.of("Orange", "Banana", "Lemon", "Mango");
