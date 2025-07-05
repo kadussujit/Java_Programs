@@ -19,7 +19,7 @@ public class AscendingOrder {
         sc.close();
 
         arraysInAscendingOrder(array);
-        System.out.println("Arrays in descending order: ");
+        System.out.println("Arrays in ascending order: ");
         System.out.println(Arrays.toString(array));
     }
 

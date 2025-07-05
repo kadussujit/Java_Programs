@@ -3,12 +3,29 @@ package strings;
 import java.util.*;
 import java.util.Map.Entry;
 
-public class MostFrequentWord {
+public class  MostFrequentWord {
     /*
     Write a java program to find the word with the highest frequency in a string.
     String str = This is a test. This test is just a test.
-    Most repeated word: very
-    No of occurence: 2
+    Most repeated word: test
+    No of occurence: 3
+
+    str = "apple banana apple orange banana apple"
+    Most repeated words: [apple]
+    Repeated 3 times
+
+    str = "Dog dog DOG doG cat CAT"
+    Most repeated words: [dog]
+    Repeated 4 times
+
+    str = "Hi! How are you? I hope you are doing well. Are you okay?"
+    Most repeated words: [are, you]
+    Repeated 3 times
+
+    str = "test123! test test."
+    Most repeated words: [test]
+    Repeated 2 times
+
      */
 
     public static void main(String[] args) {
@@ -19,7 +36,7 @@ public class MostFrequentWord {
 
     private static void findMostFrequentWord(String str) {
         // Split the string into words and normalize by converting to lowercase
-        String[] words = str.toLowerCase().split(" ");
+        String[] words = str.toLowerCase().replaceAll("[^a-z\\s]", "").split("\\s+");
 
         // Use a HashMap to count word occurrences
         Map<String, Integer> map = new HashMap<>();
