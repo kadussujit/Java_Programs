@@ -1,0 +1,24 @@
+[
+  {
+    "timestamp": "2025-08-24T10:12:00Z",
+    "level": "INFO",
+    "message": "Service started."
+  },
+  {
+    "timestamp": "2025-08-24T10:13:45Z",
+    "level": "ERROR",
+    "message": "Null pointer exception occurred.",
+    "details": {
+      "exception": {
+        "type": "NullPointerException",
+        "message": "Cannot invoke \"String.length()\" because \"str\" is null",
+        "stackTrace": ["com.example.MainClass.main(MainClass.java:25)"]
+      }
+    }
+  },
+  {
+    "timestamp": "2025-08-24T10:15:30Z",
+    "level": "WARN",
+    "message": "Deprecated API usage."
+  }
+]
